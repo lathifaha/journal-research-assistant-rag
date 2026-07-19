@@ -18,3 +18,10 @@ vectorstore/
 data/*.pdf
 
 .DS_Store
+
+app1.py
+app2.py
+app3.py
+cek.py
+ta1.py
+rag/

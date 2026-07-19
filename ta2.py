@@ -76,7 +76,7 @@ def create_vectorstore(text):
 def build_rag_prompt(context, question):
 
     return f"""
-Anda adalah seorang peneliti akademik dan reviewer jurnal.
+Anda adalah seorang peneliti akademik dan reviewer jurnal ilmiah.
 
 Gunakan hanya informasi yang terdapat pada dokumen.
 
